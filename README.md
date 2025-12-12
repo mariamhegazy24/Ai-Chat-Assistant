@@ -18,10 +18,13 @@ A simple AI-powered chat assistant built using **React js**, **Chakra ui**, and 
 ### 1️⃣ Clone the project
 git clone https://github.com/mariamhegazy24/Ai-Chat-Assistant.git
 ### 2️⃣ Navigate to the project folder and install dependencies
+
 cd CHAT-APP
+
 npm install
 ### 3️⃣ Create a `.env` file (DO NOT PUT IT IN GIT)
 echo "OPENAI_API_KEY=your_api_key_here" > .env
+
 ⚠️ Make sure `.env` is included in `.gitignore`
 
 ## ▶️ Run the Project
